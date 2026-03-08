@@ -71,3 +71,5 @@ gem 'bootstrap', '~> 5.3.0' # デザイン用
 gem 'jquery-rails'
 
 gem "sassc-rails"
+
+gem "sassc-rails"
